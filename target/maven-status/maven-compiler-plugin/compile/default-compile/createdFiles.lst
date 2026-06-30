@@ -1,0 +1,17 @@
+com/example/mlopsapi/model/MachineLearningModel.class
+com/example/mlopsapi/model/EvaluationMetric.class
+com/example/mlopsapi/dao/BookDAO.class
+com/example/mlopsapi/resources/MLWorkspaceResource.class
+com/example/mlopsapi/resources/BookResource.class
+com/example/mlopsapi/dao/MLWorkspaceDAO.class
+com/example/mlopsapi/model/Workspace.class
+com/example/mlopsapi/model/Book.class
+com/example/mlopsapi/resources/EvaluationMetricResource.class
+com/example/mlopsapi/model/MLWorkspace.class
+com/example/mlopsapi/resources/JakartaEE8Resource.class
+com/example/mlopsapi/resources/MachineLearningModelResource.class
+com/example/mlopsapi/dao/EvaluationMetricDAO.class
+com/example/mlopsapi/resources/WorkspaceResource.class
+com/example/mlopsapi/dao/MachineLearningModelDAO.class
+com/example/mlopsapi/dao/WorkspaceDAO.class
+com/example/mlopsapi/JakartaRestConfiguration.class

@@ -1,0 +1,17 @@
+/Users/biniama/Desktop/MLOpsAPI/src/main/java/com/example/mlopsapi/model/MachineLearningModel.java
+/Users/biniama/Desktop/MLOpsAPI/src/main/java/com/example/mlopsapi/resources/WorkspaceResource.java
+/Users/biniama/Desktop/MLOpsAPI/src/main/java/com/example/mlopsapi/resources/EvaluationMetricResource.java
+/Users/biniama/Desktop/MLOpsAPI/src/main/java/com/example/mlopsapi/resources/JakartaEE8Resource.java
+/Users/biniama/Desktop/MLOpsAPI/src/main/java/com/example/mlopsapi/dao/WorkspaceDAO.java
+/Users/biniama/Desktop/MLOpsAPI/src/main/java/com/example/mlopsapi/resources/BookResource.java
+/Users/biniama/Desktop/MLOpsAPI/src/main/java/com/example/mlopsapi/dao/EvaluationMetricDAO.java
+/Users/biniama/Desktop/MLOpsAPI/src/main/java/com/example/mlopsapi/dao/BookDAO.java
+/Users/biniama/Desktop/MLOpsAPI/src/main/java/com/example/mlopsapi/JakartaRestConfiguration.java
+/Users/biniama/Desktop/MLOpsAPI/src/main/java/com/example/mlopsapi/model/Workspace.java
+/Users/biniama/Desktop/MLOpsAPI/src/main/java/com/example/mlopsapi/model/MLWorkspace.java
+/Users/biniama/Desktop/MLOpsAPI/src/main/java/com/example/mlopsapi/dao/MLWorkspaceDAO.java
+/Users/biniama/Desktop/MLOpsAPI/src/main/java/com/example/mlopsapi/resources/MLWorkspaceResource.java
+/Users/biniama/Desktop/MLOpsAPI/src/main/java/com/example/mlopsapi/dao/MachineLearningModelDAO.java
+/Users/biniama/Desktop/MLOpsAPI/src/main/java/com/example/mlopsapi/resources/MachineLearningModelResource.java
+/Users/biniama/Desktop/MLOpsAPI/src/main/java/com/example/mlopsapi/model/EvaluationMetric.java
+/Users/biniama/Desktop/MLOpsAPI/src/main/java/com/example/mlopsapi/model/Book.java
